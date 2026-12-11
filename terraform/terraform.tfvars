@@ -22,4 +22,4 @@ addons = {
 }
 
 # Resource group name
-resource_group_name = "aks-gitops"
+resource_group_name = "rg-aks-gitops"
